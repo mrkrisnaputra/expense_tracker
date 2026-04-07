@@ -1,17 +1,35 @@
 # expense_tracker
+## Fitur Utama
+* Mencatat pengeluaran berdasarkan kategori.
+* Antarmuka yang bersih dan responsif.
+* Penyimpanan data lokal/cloud (sesuai kebutuhan proyek).
 
-A new Flutter project.
+## Persiapan Awal (Getting Started)
 
-## Getting Started
+Jika Anda ingin menjalankan proyek ini kembali di masa depan, pastikan lingkungan Flutter Anda sudah siap:
 
-This project is a starting point for a Flutter application.
+1.  **Instalasi:** Pastikan Flutter SDK sudah terinstal di perangkat Anda.
+2.  **Ambil Dependensi:** Jalankan perintah berikut di terminal:
+    ```bash
+    flutter pub get
+    ```
+3.  **Jalankan Aplikasi:** Gunakan emulator atau perangkat fisik, lalu jalankan:
+    ```bash
+    flutter run
+    ```
 
-A few resources to get you started if this is your first Flutter project:
+## Sumber Belajar Flutter
+Beberapa sumber daya untuk membantu Anda memulai jika ini adalah proyek pertama Anda:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+* [Panduan Belajar Flutter](https://docs.flutter.dev/get-started/learn-flutter)
+* [Menulis Aplikasi Flutter Pertama](https://docs.flutter.dev/get-started/codelab)
+* [Referensi Belajar Flutter](https://docs.flutter.dev/reference/learning-resources)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Untuk bantuan lebih lanjut mengenai pengembangan Flutter, kunjungi [dokumentasi online](https://docs.flutter.dev/) yang menyediakan tutorial, contoh, dan referensi API lengkap.
+
+---
+*Dibuat oleh Krisna Putra sebagai dokumentasi pribadi.*
+
+Link Video
+[Learn+Expense+Tracker+.webm](https://github.com/user-attachments/assets/776b7600-7224-40e4-be35-8818c1e4bcc8)
+
