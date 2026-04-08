@@ -20,6 +20,7 @@ class _ExpensesState extends State<Expenses>{
 
   void _openAddExpenseOverlay(){
     showModalBottomSheet(
+      useSafeArea: true,
       isScrollControlled: true,
       context: context, builder: (ctx){
       return NewExpense(onAddExpense: _addExpense,);
@@ -48,8 +49,10 @@ class _ExpensesState extends State<Expenses>{
       )
       );
   }
+
   @override
   Widget build(BuildContext context) {
+    final width=MediaQuery.of(context).size.width;
     Widget maincontent= const Center(child: Text('No Expenses Found . start Adding some !'),);
     if(_registerExpenses.isNotEmpty){
       maincontent=ExpensesList(
@@ -64,9 +67,17 @@ class _ExpensesState extends State<Expenses>{
           icon: const Icon(Icons.add))
         ],
       ),
-      body: Column(
+      body: 
+        width <600 ?  Column(
         children:  [
           Chart(expenses: _registerExpenses),
+          Expanded(
+            child: maincontent,
+              ),
+        ],)
+        :Row(
+        children:  [
+          Expanded(child: Chart(expenses: _registerExpenses)),
           Expanded(
             child: maincontent,
               ),
